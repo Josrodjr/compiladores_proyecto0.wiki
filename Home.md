@@ -1,4 +1,5 @@
-Welcome to the compiladores_proyecto0 wiki!
+Wiki del proyecto 0
+UVG 2020
 
 Indice
 1. [Decaf en ANTLR ft. Python3](https://github.com/Josrodjr/compiladores_proyecto0/wiki/Decaf-en-ANTLR-ft.-Python3)
